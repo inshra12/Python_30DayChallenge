@@ -33,9 +33,13 @@ def factorial(num):
         fac = fac*i
     return fac
 
-number = int(input("Give number for factorial:"))
-print(factorial(number))
+# number = int(input("Give number for factorial:"))
+# print(factorial(number))
 
 # Practice Problem: Create a list of 5 fruits. Add a new fruit to the end of the list,
 # then remove the second fruit (at index 1).
 fruits = ["apple", "banana", "cherry", "date", "elderberry"]
+fruits.append("strawberry")
+print(fruits)
+fruits.remove(fruits[1])
+print(fruits)
