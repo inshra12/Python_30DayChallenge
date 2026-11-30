@@ -41,7 +41,7 @@ def product_or_sum(num1,num2):
 # print(product_or_sum(40,30))
 
 
-# Practice Problem: Iterate through the first 10 numbers (0–9). 
+# Practice Problem 2: Iterate through the first 10 numbers (0–9). 
 # In each iteration, print the current number, the previous number, and their sum.
 prev = 0
 for i in range(10):
