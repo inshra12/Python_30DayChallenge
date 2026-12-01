@@ -17,8 +17,13 @@
 
 # Practice Problem 10: Given a list of integers, find and print
 # both the largest and the smallest numbers.
-nums = [45, 2, 89, 12, 7]
-largest = max(nums)
-smallest = min(nums)
-print(f"maximum is {largest} \nminimum is: {smallest}")
+# nums = [45, 2, 89, 12, 7]
+# largest = max(nums)
+# smallest = min(nums)
+# print(f"maximum is {largest} \nminimum is: {smallest}")
 
+# Practice Problem 11: Write a script that takes a list containing
+# duplicate items and returns a new list with only unique elements.
+data = [1, 2, 2, 3, 4, 4, 4, 5]
+uniqueList = list(set(data))
+print(uniqueList)
