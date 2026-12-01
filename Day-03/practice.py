@@ -30,7 +30,14 @@
 
 # Practice Problem 12: Iterate through a given list of numbers and
 # print only those numbers which are divisible by 5.
-num_list = [10, 20, 33, 46, 55]
-for num in num_list:
-    if num%5==0:
-        print(num)
+# num_list = [10, 20, 33, 46, 55]
+# for num in num_list:
+#     if num%5==0:
+#         print(num)
+
+
+# Practice Problem 13: Write a program to find how many times the substring
+# “Emma” appears in a given string.
+str_x = "Emma is good developer. Emma is a writer Emma"
+count = str_x.count('Emma')
+print(count)
