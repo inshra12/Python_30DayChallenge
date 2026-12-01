@@ -24,6 +24,13 @@
 
 # Practice Problem 11: Write a script that takes a list containing
 # duplicate items and returns a new list with only unique elements.
-data = [1, 2, 2, 3, 4, 4, 4, 5]
-uniqueList = list(set(data))
-print(uniqueList)
+# data = [1, 2, 2, 3, 4, 4, 4, 5]
+# uniqueList = list(set(data))
+# print(uniqueList)
+
+# Practice Problem 12: Iterate through a given list of numbers and
+# print only those numbers which are divisible by 5.
+num_list = [10, 20, 33, 46, 55]
+for num in num_list:
+    if num%5==0:
+        print(num)
