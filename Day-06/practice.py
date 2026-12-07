@@ -33,7 +33,14 @@
 #         print("*",end=' ')
 #     print("\n")
 # in reverse:
-for i in range(5,0,-1):
-    for j in range(0,i):
-        print("*",end=' ')
-    print("\n")
+# for i in range(5,0,-1):
+#     for j in range(0,i):
+#         print("*",end=' ')
+#     print("\n")
+
+# Practice Problem 21: Write a function called exponent(base, exp) that returns an 
+# integer value of the base raised to the power of the exponent.
+def exponent(base, exp):
+    return base**exp
+
+print(exponent(2,5))
