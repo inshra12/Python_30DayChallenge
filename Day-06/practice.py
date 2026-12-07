@@ -22,7 +22,18 @@
 
 # Practice Problem19: Print a multiplication table from 1 to 10 in a formatted grid.
 
-for i in range(1,11):
-    for j in range(1,11):
-        print(i*j,end='\t')
+# for i in range(1,11):
+#     for j in range(1,11):
+#         print(i*j,end='\t')
+#     print("\n")
+
+# Practice Problem20: Print a downward half-pyramid pattern using stars (*).
+# for i in range(5):
+#     for j in range(5-i):
+#         print("*",end=' ')
+#     print("\n")
+# in reverse:
+for i in range(5,0,-1):
+    for j in range(0,i):
+        print("*",end=' ')
     print("\n")
